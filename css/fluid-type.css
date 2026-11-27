@@ -1,0 +1,13 @@
+/*
+ * Fluid type scale with clamp(): sizes grow smoothly from a 360px to a
+ * 1440px viewport. Map these to Bricks / Breakdance global variables.
+ * Assumes 1rem = 16px.
+ */
+:root {
+	--fs-sm:  clamp(0.875rem, 0.854rem + 0.09vw, 0.9375rem); /* 14 → 15px */
+	--fs-md:  clamp(1rem, 0.958rem + 0.19vw, 1.125rem);      /* 16 → 18px */
+	--fs-lg:  clamp(1.25rem, 1.167rem + 0.37vw, 1.5rem);     /* 20 → 24px */
+	--fs-xl:  clamp(1.5rem, 1.333rem + 0.74vw, 2rem);        /* 24 → 32px */
+	--fs-2xl: clamp(2rem, 1.667rem + 1.48vw, 3rem);          /* 32 → 48px */
+	--fs-3xl: clamp(2.5rem, 2rem + 2.22vw, 4rem);            /* 40 → 64px */
+}
